@@ -1,0 +1,5 @@
+{"ts": "2026-12-25T09:03:00+08:00", "iter": "iter-03", "event": "gate", "actor": "组员甲", "note": "起草 iter-03 A 区（3 条 AC，含校验顺序）"}
+{"ts": "2026-12-25T09:29:00+08:00", "iter": "iter-03", "event": "approve", "actor": "组员甲", "note": "组员甲签字"}
+{"ts": "2026-12-25T09:35:00+08:00", "iter": "iter-03", "event": "red", "actor": "组员甲", "note": "AC-1.3/2.1/2.2 红（501）"}
+{"ts": "2026-12-25T10:12:00+08:00", "iter": "iter-03", "event": "green", "actor": "组员甲", "note": "validateWindow 实现，顺序固定"}
+{"ts": "2026-12-25T10:26:00+08:00", "iter": "iter-03", "event": "mutation", "actor": "组员甲", "note": "overlaps < → <= 后 4 条红，已还原"}

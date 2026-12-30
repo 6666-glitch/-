@@ -1,0 +1,5 @@
+{"ts": "2026-12-26T09:01:00+08:00", "iter": "iter-04", "event": "gate", "actor": "组员乙", "note": "起草 iter-04 A 区（4 条 AC）"}
+{"ts": "2026-12-26T09:33:00+08:00", "iter": "iter-04", "event": "approve", "actor": "组员乙", "note": "组员乙签字"}
+{"ts": "2026-12-26T09:41:00+08:00", "iter": "iter-04", "event": "red", "actor": "组员乙", "note": "4 条均红（501）"}
+{"ts": "2026-12-26T10:20:00+08:00", "iter": "iter-04", "event": "green", "actor": "组员乙", "note": "cancel-booking 实现（状态机 + 截止线）"}
+{"ts": "2026-12-26T10:35:00+08:00", "iter": "iter-04", "event": "mutation", "actor": "组员乙", "note": "canCancel >= → > 后 AC-3.2 变红，已还原"}

@@ -1,0 +1,6 @@
+{"ts": "2026-12-27T09:02:00+08:00", "iter": "iter-05", "event": "gate", "actor": "组员甲", "note": "起草 iter-05 A 区（4 条 AC）"}
+{"ts": "2026-12-27T09:30:00+08:00", "iter": "iter-05", "event": "approve", "actor": "组员甲", "note": "组员甲签字"}
+{"ts": "2026-12-27T09:38:00+08:00", "iter": "iter-05", "event": "red", "actor": "组员甲", "note": "4 条均红（501 / [501,501]）"}
+{"ts": "2026-12-27T10:22:00+08:00", "iter": "iter-05", "event": "green", "actor": "组员甲", "note": "list-bookings + 配额 + 并发收口，41 通过"}
+{"ts": "2026-12-27T10:39:00+08:00", "iter": "iter-05", "event": "mutation", "actor": "组员甲", "note": "quotaReached >= → > 后 AC-4.2 变红，已还原"}
+{"ts": "2026-12-27T11:05:00+08:00", "iter": "iter-05", "event": "ac-coverage", "actor": "组员甲", "note": "C0–C5 全绿"}

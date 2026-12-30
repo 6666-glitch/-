@@ -1,0 +1,7 @@
+{"ts": "2026-12-23T09:02:00+08:00", "iter": "iter-02", "event": "gate", "actor": "组员乙", "note": "起草 iter-02 A 区（3 条 AC）"}
+{"ts": "2026-12-23T09:31:00+08:00", "iter": "iter-02", "event": "approve", "actor": "组员乙", "note": "组员乙签字"}
+{"ts": "2026-12-23T09:36:00+08:00", "iter": "iter-02", "event": "entity", "actor": "组员乙", "note": "新增 Booking 实体"}
+{"ts": "2026-12-23T09:44:00+08:00", "iter": "iter-02", "event": "red", "actor": "组员乙", "note": "AC-5.2/1.1/1.2 均红（501）"}
+{"ts": "2026-12-23T10:28:00+08:00", "iter": "iter-02", "event": "green", "actor": "组员乙", "note": "实现 create-booking（事务 + 冲突复查）"}
+{"ts": "2026-12-23T10:44:00+08:00", "iter": "iter-02", "event": "mutation", "actor": "组员乙", "note": "删 findConflict 分支 → AC-1.2/1.4 变红，已还原"}
+{"ts": "2026-12-23T11:10:00+08:00", "iter": "iter-02", "event": "fix", "actor": "组员乙", "note": "撤掉唯一索引，AC-3.1 不再被误拦"}
